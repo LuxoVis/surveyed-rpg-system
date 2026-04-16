@@ -1,0 +1,22 @@
+{
+  "id": "surveyed-campaign",
+  "name": "Surveyed Campaign System",
+  "version": "1.0.0",
+
+  "stats": [
+    { "id": "power", "name": "Power" },
+    { "id": "agility", "name": "Agility" },
+    { "id": "mind", "name": "Mind" },
+    { "id": "will", "name": "Will" }
+  ],
+
+  "resources": [
+    { "id": "hp", "name": "Health", "max": "10 + power * 2" },
+    { "id": "stress", "name": "Stress", "max": "10 + will" }
+  ],
+
+  "derived": [
+    { "id": "attack", "value": "1d20 + power" },
+    { "id": "defense", "value": "10 + agility" }
+  ]
+}
